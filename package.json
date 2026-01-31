@@ -1,4 +1,12 @@
 {
+  "name": "eye2-2api-bun",
+  "version": "4.5.0-bun",
+  "description": "Bun Edition WebSocket API Server",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run index.ts",
+    "start": "bun run index.ts"
+  },
   "dependencies": {
     "ws": "^8.18.3"
   }
