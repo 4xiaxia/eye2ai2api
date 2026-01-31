@@ -4,7 +4,7 @@
   "description": "Bun Edition WebSocket API Server",
   "type": "module",
   "scripts": {
-    "dev": "bun run index.ts",
+    "dev": "bun run --hot index.ts",
     "start": "bun run index.ts"
   },
   "dependencies": {
